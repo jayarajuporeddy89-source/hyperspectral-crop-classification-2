@@ -85,8 +85,7 @@ Refer to the individual files for their specific execution instructions.
 ## 10. Authors
 
 **Poreddy Jayaraju**  
-Department of Information Technology  
-Guru Nanak Institutions Technical Campus, India
+Department of Computer Science and Engineering, IIIT Dharwad, India
 
 **Dr. Sunil C.K.**
 
