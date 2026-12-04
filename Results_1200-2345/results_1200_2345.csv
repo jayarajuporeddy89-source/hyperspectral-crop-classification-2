@@ -1,0 +1,145 @@
+crop,target,range,bands,samples,model,accuracy_mean,accuracy_std,macroF1_mean
+all_crops,Crop,470-750,27,6988,SVM (RBF),76.445,0.846,71.964
+all_crops,Crop,470-750,27,6988,Random Forest,73.841,0.219,71.591
+all_crops,Crop,470-750,27,6988,Logistic Regression,66.271,0.711,58.813
+all_crops,Crop,470-750,27,6988,XGBoost,72.024,0.703,70.748
+all_crops,Crop,750-1200,34,6988,SVM (RBF),70.02,0.901,60.663
+all_crops,Crop,750-1200,34,6988,Random Forest,67.587,0.778,58.719
+all_crops,Crop,750-1200,34,6988,Logistic Regression,65.441,0.936,53.582
+all_crops,Crop,750-1200,34,6988,XGBoost,67.001,0.47,60.664
+all_crops,Crop,750-1200,34,6988,SVM (RBF),70.02,0.901,60.663
+all_crops,Crop,750-1200,34,6988,Random Forest,67.587,0.778,58.719
+all_crops,Crop,750-1200,34,6988,Logistic Regression,65.441,0.936,53.582
+all_crops,Crop,750-1200,34,6988,XGBoost,67.001,0.47,60.664
+all_crops,Crop,750-1200,34,6988,SVM (RBF),70.02,0.901,60.663
+all_crops,Crop,750-1200,34,6988,Random Forest,67.587,0.778,58.719
+all_crops,Crop,750-1200,34,6988,Logistic Regression,65.441,0.936,53.582
+all_crops,Crop,750-1200,34,6988,XGBoost,67.001,0.47,60.664
+all_crops,Crop,1200-2345,66,6988,SVM (RBF),74.07,1.041,62.237
+all_crops,Crop,1200-2345,66,6988,Random Forest,73.469,1.146,65.022
+all_crops,Crop,1200-2345,66,6988,Logistic Regression,64.496,0.574,55.538
+all_crops,Crop,1200-2345,66,6988,XGBoost,71.823,1.279,66.587
+all_crops,Crop,1200-2345,66,6988,SVM (RBF),74.07,1.041,62.237
+all_crops,Crop,1200-2345,66,6988,Random Forest,73.469,1.146,65.022
+all_crops,Crop,1200-2345,66,6988,Logistic Regression,64.496,0.574,55.538
+all_crops,Crop,1200-2345,66,6988,XGBoost,71.823,1.279,66.587
+corn,Stage,470-750,27,2622,SVM (RBF),82.457,1.187,76.941
+corn,Stage,470-750,27,2622,Random Forest,78.832,1.423,70.589
+corn,Stage,470-750,27,2622,Logistic Regression,79.863,1.081,73.795
+corn,Stage,470-750,27,2622,XGBoost,79.633,0.807,71.523
+corn,Stage,750-1200,34,2622,SVM (RBF),86.728,1.342,82.334
+corn,Stage,750-1200,34,2622,Random Forest,80.893,1.267,73.924
+corn,Stage,750-1200,34,2622,Logistic Regression,84.401,1.062,80.623
+corn,Stage,750-1200,34,2622,XGBoost,82.036,1.739,75.504
+corn,Stage,750-1200,34,2622,SVM (RBF),86.728,1.342,82.334
+corn,Stage,750-1200,34,2622,Random Forest,80.893,1.267,73.924
+corn,Stage,750-1200,34,2622,Logistic Regression,84.401,1.062,80.623
+corn,Stage,750-1200,34,2622,XGBoost,82.036,1.739,75.504
+corn,Stage,750-1200,34,2622,SVM (RBF),86.728,1.342,82.334
+corn,Stage,750-1200,34,2622,Random Forest,80.893,1.267,73.924
+corn,Stage,750-1200,34,2622,Logistic Regression,84.401,1.062,80.623
+corn,Stage,750-1200,34,2622,XGBoost,82.036,1.739,75.504
+corn,Stage,1200-2345,66,2622,SVM (RBF),83.067,1.211,80.171
+corn,Stage,1200-2345,66,2622,Random Forest,78.375,1.889,73.687
+corn,Stage,1200-2345,66,2622,Logistic Regression,78.489,0.961,76.297
+corn,Stage,1200-2345,66,2622,XGBoost,81.197,1.432,77.971
+corn,Stage,1200-2345,66,2622,SVM (RBF),83.067,1.211,80.171
+corn,Stage,1200-2345,66,2622,Random Forest,78.375,1.889,73.687
+corn,Stage,1200-2345,66,2622,Logistic Regression,78.489,0.961,76.297
+corn,Stage,1200-2345,66,2622,XGBoost,81.197,1.432,77.971
+cotton,Stage,470-750,27,823,SVM (RBF),76.769,2.005,64.122
+cotton,Stage,470-750,27,823,Random Forest,72.174,2.934,61.184
+cotton,Stage,470-750,27,823,Logistic Regression,73.246,3.305,58.327
+cotton,Stage,470-750,27,823,XGBoost,72.149,3.017,61.485
+cotton,Stage,750-1200,34,823,SVM (RBF),82.991,2.28,75.533
+cotton,Stage,750-1200,34,823,Random Forest,78.345,3.319,66.719
+cotton,Stage,750-1200,34,823,Logistic Regression,78.031,2.99,59.951
+cotton,Stage,750-1200,34,823,XGBoost,78.03,2.883,66.901
+cotton,Stage,750-1200,34,823,SVM (RBF),82.991,2.28,75.533
+cotton,Stage,750-1200,34,823,Random Forest,78.345,3.319,66.719
+cotton,Stage,750-1200,34,823,Logistic Regression,78.031,2.99,59.951
+cotton,Stage,750-1200,34,823,XGBoost,78.03,2.883,66.901
+cotton,Stage,750-1200,34,823,SVM (RBF),82.991,2.28,75.533
+cotton,Stage,750-1200,34,823,Random Forest,78.345,3.319,66.719
+cotton,Stage,750-1200,34,823,Logistic Regression,78.031,2.99,59.951
+cotton,Stage,750-1200,34,823,XGBoost,78.03,2.883,66.901
+cotton,Stage,1200-2345,66,823,SVM (RBF),77.911,2.278,70.297
+cotton,Stage,1200-2345,66,823,Random Forest,75.409,2.524,67.048
+cotton,Stage,1200-2345,66,823,Logistic Regression,77.35,2.232,61.409
+cotton,Stage,1200-2345,66,823,XGBoost,76.916,2.496,65.996
+cotton,Stage,1200-2345,66,823,SVM (RBF),77.911,2.278,70.297
+cotton,Stage,1200-2345,66,823,Random Forest,75.409,2.524,67.048
+cotton,Stage,1200-2345,66,823,Logistic Regression,77.35,2.232,61.409
+cotton,Stage,1200-2345,66,823,XGBoost,76.916,2.496,65.996
+rice,Stage,470-750,27,116,SVM (RBF),100.0,0.0,100.0
+rice,Stage,470-750,27,116,Random Forest,97.928,2.483,97.906
+rice,Stage,470-750,27,116,Logistic Regression,99.138,1.725,99.132
+rice,Stage,470-750,27,116,XGBoost,98.964,2.217,98.928
+rice,Stage,750-1200,34,116,SVM (RBF),95.543,3.481,95.442
+rice,Stage,750-1200,34,116,Random Forest,95.203,4.042,95.096
+rice,Stage,750-1200,34,116,Logistic Regression,96.232,3.002,96.152
+rice,Stage,750-1200,34,116,XGBoost,95.717,3.371,95.619
+rice,Stage,750-1200,34,116,SVM (RBF),95.543,3.481,95.442
+rice,Stage,750-1200,34,116,Random Forest,95.203,4.042,95.096
+rice,Stage,750-1200,34,116,Logistic Regression,96.232,3.002,96.152
+rice,Stage,750-1200,34,116,XGBoost,95.717,3.371,95.619
+rice,Stage,750-1200,34,116,SVM (RBF),95.543,3.481,95.442
+rice,Stage,750-1200,34,116,Random Forest,95.203,4.042,95.096
+rice,Stage,750-1200,34,116,Logistic Regression,96.232,3.002,96.152
+rice,Stage,750-1200,34,116,XGBoost,95.717,3.371,95.619
+rice,Stage,1200-2345,66,116,SVM (RBF),95.362,3.612,95.314
+rice,Stage,1200-2345,66,116,Random Forest,95.348,3.448,95.282
+rice,Stage,1200-2345,66,116,Logistic Regression,96.217,3.303,96.174
+rice,Stage,1200-2345,66,116,XGBoost,95.703,3.64,95.635
+rice,Stage,1200-2345,66,116,SVM (RBF),95.362,3.612,95.314
+rice,Stage,1200-2345,66,116,Random Forest,95.348,3.448,95.282
+rice,Stage,1200-2345,66,116,Logistic Regression,96.217,3.303,96.174
+rice,Stage,1200-2345,66,116,XGBoost,95.703,3.64,95.635
+soybean,Stage,470-750,27,2086,SVM (RBF),83.461,1.781,76.219
+soybean,Stage,470-750,27,2086,Random Forest,79.674,2.6,70.786
+soybean,Stage,470-750,27,2086,Logistic Regression,79.051,1.012,71.072
+soybean,Stage,470-750,27,2086,XGBoost,79.673,2.707,70.448
+soybean,Stage,750-1200,34,2086,SVM (RBF),81.16,1.28,70.577
+soybean,Stage,750-1200,34,2086,Random Forest,76.845,2.161,67.256
+soybean,Stage,750-1200,34,2086,Logistic Regression,79.146,1.701,69.787
+soybean,Stage,750-1200,34,2086,XGBoost,77.277,1.426,67.276
+soybean,Stage,750-1200,34,2086,SVM (RBF),81.16,1.28,70.577
+soybean,Stage,750-1200,34,2086,Random Forest,76.845,2.161,67.256
+soybean,Stage,750-1200,34,2086,Logistic Regression,79.146,1.701,69.787
+soybean,Stage,750-1200,34,2086,XGBoost,77.277,1.426,67.276
+soybean,Stage,750-1200,34,2086,SVM (RBF),81.16,1.28,70.577
+soybean,Stage,750-1200,34,2086,Random Forest,76.845,2.161,67.256
+soybean,Stage,750-1200,34,2086,Logistic Regression,79.146,1.701,69.787
+soybean,Stage,750-1200,34,2086,XGBoost,77.277,1.426,67.276
+soybean,Stage,1200-2345,66,2086,SVM (RBF),81.495,1.786,74.35
+soybean,Stage,1200-2345,66,2086,Random Forest,76.557,2.565,68.709
+soybean,Stage,1200-2345,66,2086,Logistic Regression,81.303,2.753,74.761
+soybean,Stage,1200-2345,66,2086,XGBoost,79.577,2.699,72.766
+soybean,Stage,1200-2345,66,2086,SVM (RBF),81.495,1.786,74.35
+soybean,Stage,1200-2345,66,2086,Random Forest,76.557,2.565,68.709
+soybean,Stage,1200-2345,66,2086,Logistic Regression,81.303,2.753,74.761
+soybean,Stage,1200-2345,66,2086,XGBoost,79.577,2.699,72.766
+winter_wheat,Stage,470-750,27,1341,SVM (RBF),83.61,1.509,78.949
+winter_wheat,Stage,470-750,27,1341,Random Forest,80.776,1.933,74.11
+winter_wheat,Stage,470-750,27,1341,Logistic Regression,78.091,1.637,63.551
+winter_wheat,Stage,470-750,27,1341,XGBoost,81.835,1.389,75.786
+winter_wheat,Stage,750-1200,34,1341,SVM (RBF),88.904,1.464,79.055
+winter_wheat,Stage,750-1200,34,1341,Random Forest,83.281,1.761,67.597
+winter_wheat,Stage,750-1200,34,1341,Logistic Regression,86.473,1.514,73.936
+winter_wheat,Stage,750-1200,34,1341,XGBoost,85.04,1.869,72.505
+winter_wheat,Stage,750-1200,34,1341,SVM (RBF),88.904,1.464,79.055
+winter_wheat,Stage,750-1200,34,1341,Random Forest,83.281,1.761,67.597
+winter_wheat,Stage,750-1200,34,1341,Logistic Regression,86.473,1.514,73.936
+winter_wheat,Stage,750-1200,34,1341,XGBoost,85.04,1.869,72.505
+winter_wheat,Stage,750-1200,34,1341,SVM (RBF),88.904,1.464,79.055
+winter_wheat,Stage,750-1200,34,1341,Random Forest,83.281,1.761,67.597
+winter_wheat,Stage,750-1200,34,1341,Logistic Regression,86.473,1.514,73.936
+winter_wheat,Stage,750-1200,34,1341,XGBoost,85.04,1.869,72.505
+winter_wheat,Stage,1200-2345,66,1341,SVM (RBF),88.532,1.559,82.846
+winter_wheat,Stage,1200-2345,66,1341,Random Forest,83.177,1.835,73.952
+winter_wheat,Stage,1200-2345,66,1341,Logistic Regression,84.46,2.481,76.608
+winter_wheat,Stage,1200-2345,66,1341,XGBoost,84.49,1.947,75.124
+winter_wheat,Stage,1200-2345,66,1341,SVM (RBF),88.532,1.559,82.846
+winter_wheat,Stage,1200-2345,66,1341,Random Forest,83.177,1.835,73.952
+winter_wheat,Stage,1200-2345,66,1341,Logistic Regression,84.46,2.481,76.608
+winter_wheat,Stage,1200-2345,66,1341,XGBoost,84.49,1.947,75.124
